@@ -1,6 +1,114 @@
 # 💫 About Me:
-Final-Year B.Tech Artificial Intelligence and Data Science Student (2023–2027)<br><br>AI Enthusiast | Full Stack Developer | Data Analyst<br><br>🚀 About Me<br>🎓 Final-Year B.Tech Artificial Intelligence and Data Science Student<br>📈 CGPA: 8.75<br>🏆 Best Programmer Award – AI Excellence Awards 2026<br>🥇 Winner – AI Sprint Day Hackathon 2026<br>🌍 Participant – AI for Sustainability International Hackathon, Canadian University Dubai<br>💡 Passionate about Artificial Intelligence, Machine Learning, Data Science, Computer Vision, Cybersecurity, and Full Stack Development<br>🚀 Dedicated to developing intelligent systems that solve real-world problems<br>🌐 Connect with Me<br>LinkedIn: www.linkedin.com/in/benina-a-914025366<br>Email: ben10alexantony@gmail.com<br>GitHub: github.com/benina487<br>💻 Technical Skills<br>Programming Languages<br>Python<br>Java<br>C<br>SQL<br>Web Development<br>HTML<br>CSS<br>JavaScript<br>REST APIs<br>Databases<br>MySQL<br>MongoDB<br>Data Analytics & Visualization<br>Power BI<br>Tableau<br>Excel<br>Core Concepts<br>Machine Learning<br>Computer Vision<br>Data Structures<br>DBMS<br>Cybersecurity<br>🔥 Featured Projects<br>❤️ BioPulse Acoustic AI: Digital Twin<br><br>An AI-powered healthcare platform that leverages Digital Twin technology and bio-acoustic intelligence for predictive healthcare, real-time monitoring, and personalized wellness recommendations.<br><br>🧠 MedMind<br><br>An advanced AI-based mental wellness assistant featuring emotion analysis, mood tracking, personalized meditation recommendations, and conversational AI support.<br><br>🌲 Chronos Forest<br><br>An intelligent ecosystem monitoring platform that uses AI, IoT, and geospatial analytics for forest health monitoring, wildfire prediction, biodiversity conservation, and climate resilience.<br><br>🎙 Voice Biometric Authentication System<br><br>An AI-driven authentication system that verifies users using unique vocal characteristics such as pitch, tone, cadence, and pronunciation.<br><br>🦅 HawkEye<br><br>A lightweight cybersecurity vulnerability scanner designed to identify common web application security flaws and improve system protection.<br><br>🌱 Plant Stress Detection<br><br>An AI-powered solution supporting climate-resilient agriculture through early identification of plant stress conditions and disease symptoms.<br><br>🌋 Landslide Detection System<br><br>An IoT-based disaster management and early warning system featuring real-time monitoring, threshold alerts, and automated evacuation support.<br><br>📊 EngageTrack<br><br>A smart student engagement and performance analytics platform that monitors attendance, participation, behavioral patterns, and academic performance using data-driven insights.<br><br>📚 Library Management System<br><br>A digital library solution for efficient book inventory management, issue and return tracking, member administration, and record maintenance.<br><br>📈 Gold vs Silver Rate Analysis<br><br>A Power BI dashboard for analyzing precious metal price trends and market fluctuations.<br><br>🍽 Zomato Dashboard<br><br>An interactive business intelligence dashboard that provides insights into restaurant performance, ratings, and customer preferences.<br><br>🏆 Achievements<br>🥇 Winner – AI Sprint Day Hackathon 2026 (Best Innovation & Problem Solving Award)<br>🏅 Best Programmer Award – AI Excellence Awards 2026<br>🌍 International Hackathon Participant – AI for Sustainability, Canadian University Dubai<br>🤖 AI Engineer Intern<br>💡 Passionate about innovation and problem-solving through AI<br>🎯 Areas of Interest<br>Artificial Intelligence<br>Machine Learning<br>Data Science<br>Full Stack Development<br>Computer Vision<br>Cybersecurity<br>Data Analytics
+<h1 align="center">Hi 👋, I'm Benina A</h1>
+<h3 align="center">Final-Year B.Tech Artificial Intelligence and Data Science Student (2023-2027)</h3>
+<h3 align="center">AI Enthusiast | Full Stack Developer | Data Analyst</h3>
 
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com/?lines=Artificial+Intelligence+Engineer;Machine+Learning+Explorer;Data+Science+Enthusiast;Full+Stack+Developer;Computer+Vision+Researcher;Cybersecurity+Learner&center=true&width=650&height=50">
+</p>
+
+---
+
+## 🚀 About Me
+
+- 🎓 Final-Year B.Tech Artificial Intelligence and Data Science Student
+- 📈 CGPA: 8.75
+- 🏆 Best Programmer Award – AI Excellence Awards 2026
+- 🥇 Winner – AI Sprint Day Hackathon 2026
+- 🌍 Participant – AI for Sustainability International Hackathon, Canadian University Dubai
+- 💡 Passionate about AI, Machine Learning, Data Analytics, Computer Vision, Cybersecurity, and Full Stack Development
+
+
+
+## 💻 Tech Stack
+
+### Languages
+Python • Java • C • SQL
+
+### Web Development
+HTML • CSS • JavaScript • REST APIs
+
+### Databases
+MySQL • MongoDB
+
+### Data Analytics
+Power BI • Tableau • Excel
+
+### AI & Core Concepts
+Machine Learning • Computer Vision • Data Structures • DBMS • Cybersecurity
+
+---
+
+# 🔥 Featured Projects
+
+## ❤️ BioPulse Acoustic AI: Digital Twin
+AI-powered healthcare platform utilizing Digital Twin technology and bio-acoustic intelligence for predictive healthcare and personalized wellness.
+
+---
+
+## 🧠 MedMind
+Advanced AI mental wellness assistant featuring emotion analysis, mood tracking, and personalized meditation recommendations.
+
+---
+
+## 🌲 Chronos Forest
+AI-driven ecosystem intelligence platform for forest health monitoring, wildfire prediction, and biodiversity conservation.
+
+---
+
+## 🎙 Voice Biometric Authentication
+AI-based authentication system using voice characteristics such as pitch, tone, and cadence.
+
+---
+
+## 🦅 HawkEye
+Lightweight cybersecurity scanner for detecting web vulnerabilities and improving application security.
+
+---
+
+## 🌱 Plant Stress Detection
+AI solution supporting climate-resilient agriculture through early plant stress identification.
+
+---
+
+## 🌋 Landslide Detection System
+IoT-based disaster management and early warning system for landslide-prone regions.
+
+---
+
+## 📊 EngageTrack
+Smart student engagement and performance analytics platform that monitors attendance, participation, and learning patterns using data-driven insights.
+
+---
+
+## 📚 Library Management System
+A digital library solution for efficient book inventory management, issue and return tracking, and user administration.
+
+---
+
+## 📈 Gold vs Silver Rate Analysis
+Interactive Power BI dashboard for analyzing precious metal price trends and market patterns.
+
+---
+
+## 🍽 Zomato Dashboard
+Business intelligence dashboard providing insights into restaurant performance and customer trends.
+
+---
+
+## 🏆 Achievements
+
+- 🥇 Winner – AI Sprint Day Hackathon 2026 (Best Innovation & Problem Solving Award)
+- 🏅 Best Programmer Award – AI Excellence Awards 2026
+- 🌍 International Hackathon Participant – AI for Sustainability, Canadian University Dubai
+- 🤖 AI Engineer Intern
+- 💡 Passionate about solving real-world problems through AI
+
+-
+
+## 🌟 Most Used Languages
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=benina487&layout=compact&theme=tokyonight)
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/benina-a-914025366) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Benina) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ben10alexantony@gmail.com) 
